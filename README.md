@@ -2,6 +2,27 @@
 
 A comprehensive Java application demonstrating advanced object-oriented programming principles, design patterns, and best practices.
 
+![Java](https://img.shields.io/badge/Java-17-ED8B00?logo=openjdk&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-GUI-5382A1?logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?logo=apachemaven&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit-5-25A162?logo=junit5&logoColor=white)
+
+![JavaFX window with the Member Management tab listing three members and a form for adding a new member](docs/screenshots/gui-members.png)
+
+## Screenshots
+
+![Book Management tab listing the sample books](docs/screenshots/gui-books.png)
+
+The Book Management tab of the JavaFX GUI with the sample books.
+
+![Statistics tab showing member, book and borrowing counts](docs/screenshots/gui-statistics.png)
+
+The Statistics tab after pressing Refresh Statistics. The hero image above shows the Member Management tab after adding a demo member through the form.
+
+![Console menu of the library application, listing all books](docs/screenshots/cli-menu.png)
+
+The console interface: the main menu and Book Management, then View All Books (application log lines are hidden in this capture). The JavaFX GUI starts with `mvn javafx:run`; the console interface starts as described in Getting Started below.
+
 ## 🎯 Project Overview
 
 This Library Management System is a complex Java application that showcases:
